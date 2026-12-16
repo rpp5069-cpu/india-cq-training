@@ -98,7 +98,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img, svg { max-width: 100%; height: auto; }
-a { color: var(--blue); }
+a { color: var(--blue); overflow-wrap: break-word; word-break: break-all; }
 a:hover { color: var(--blue-dark); }
 
 /* ── Skip link ──────────────────────────────────────────── */
