@@ -230,19 +230,19 @@
     },
     {
       "id": "psu-motivation",
-      "apa": "Pennsylvania State University. (n.d.-a). Several well-known motivational theories [Course material]. ENGR 802: Engineering Across Cultures. https://psu.instructure.com/courses/2482833/pages/several-well-known-motivational-theories",
+      "apa": "Pennsylvania State University. (n.d.-a). Several well-known motivational theories [Course material]. https://psu.instructure.com/courses/2482833/pages/several-well-known-motivational-theories",
       "intext": "(Pennsylvania State University, n.d.-a)",
       "modules": ["M6"]
     },
     {
       "id": "psu-leadership",
-      "apa": "Pennsylvania State University. (n.d.-b). Strategic leadership across cultures [Course material]. ENGR 802: Engineering Across Cultures. https://psu.instructure.com/courses/2482833/pages/strategic-leadership-across-cultures",
+      "apa": "Pennsylvania State University. (n.d.-b). Strategic leadership across cultures [Course material]. https://psu.instructure.com/courses/2482833/pages/strategic-leadership-across-cultures",
       "intext": "(Pennsylvania State University, n.d.-b)",
       "modules": ["M3"]
     },
     {
       "id": "psu-ethics",
-      "apa": "Pennsylvania State University. (2026). International code of conduct for MNEs: Focus on application [Course material]. ENGR 802: Engineering Across Cultures. https://psu.instructure.com/courses/2482833/pages/international-code-of-conduct-for-mnes-%7C-focus-on-application",
+      "apa": "Pennsylvania State University. (2026). International code of conduct for MNEs: Focus on application [Course material]. https://psu.instructure.com/courses/2482833/pages/international-code-of-conduct-for-mnes-%7C-focus-on-application",
       "intext": "(Penn State, n.d.)",
       "modules": ["M5"]
     },
@@ -308,7 +308,7 @@
     {
       "id": "mark-interview",
       "citation": "Mark, personal communication, November 14, 2026",
-      "note": "In-text only — not listed in APA reference list per APA 7th ed. Mark is Director of Network Development interviewed by team member Christopher Toevs. Identified by first name and general professional description only.",
+      "note": "In-text only — not listed in APA reference list per APA 7th ed. Mark is Director of Network Development interviewed by a team member. Identified by first name and general professional description only.",
       "modules": ["M1", "M2", "M5", "M7"],
       "key_claims": [
         "Technical expertise carried weight on team; local department heads and senior staff played important role in coordinating work",
@@ -319,7 +319,7 @@
     },
     {
       "id": "classmate-questions",
-      "citation": "ENGR802 classmates, personal communications, October 5–11, 2026",
+      "citation": "classmates, personal communications, October 5–11, 2026",
       "note": "In-text only. 18 questions from class discussion of Japan–India Shinkansen case.",
       "modules": ["Capstone"]
     },
