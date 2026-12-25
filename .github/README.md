@@ -15,7 +15,7 @@ A CQ pre-check, seven modules and a capstone:
 6. Motivation techniques
 7. Innovation and the diffusion of innovations
 
-The capstone and action plan apply the modules to a working scenario, and a CQ post-check closes the training.
+A capstone and an action plan help you apply what you learned, and a CQ post-check closes the training.
 
 ## Layout
 
